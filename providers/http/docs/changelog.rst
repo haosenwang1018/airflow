@@ -41,6 +41,12 @@ Breaking changes
   Before upgrading, ensure all HTTP tasks with ``deferrable=True`` that are currently in
   ``deferred`` state have completed or been cleared.
 
+.. Review and move the new changes to one of the sections above:
+   * ``Add 'lifecycle' field to provider.yaml schema and all providers per AIP-95 (#62190)``
+   * ``YAML first discovery for connection form metadata (#60410)``
+   * ``Replace pickle with json serialization for http triggers (#61662)``
+   * ``CI: Upgrade important CI environment (#61417)``
+
 5.6.4
 .....
 

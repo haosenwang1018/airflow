@@ -52,6 +52,13 @@ Bug Fixes
 .. Below changes are excluded from the changelog. Move them to
    appropriate section above if needed. Do not delete the lines(!):
 
+.. Review and move the new changes to one of the sections above:
+   * ``Add 'lifecycle' field to provider.yaml schema and all providers per AIP-95 (#62190)``
+   * ``Add missing conn-fields for providers migrated to yaml (#62116)``
+   * ``Migrate connection UI metadata to YAML for some providers (#62011)``
+   * ``Azure Message Bus - CommonMessageQueue Interface (#52712) (#61924)``
+   * ``Providers wave 2026-02-10 (#61746)``
+
 12.10.3
 .......
 
